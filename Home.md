@@ -6,11 +6,11 @@ Hi, all the members of group 15. For convenience, I would like to share our find
 
 **Wiki is a website or database developed collaboratively by a community of users, allowing any user to add and edit content.**
 
-## Content
-- Group Detail
-- Problem Statement
-- Material 
-- Progress
+## Subpage
+- 公告板 Dashboard
+- 资料 Findings
+- 程序设计 Design
+- 代码 Code
 
 
 
