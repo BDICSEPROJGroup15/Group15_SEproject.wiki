@@ -1,4 +1,4 @@
-# Home Page
+[公告板 Dashboard （每周更新)](https://github.com/BDICSEPROJGroup15/Group15_SEproject/wiki/Weeky-DashBoard)# Home Page
 
 Welcome to the Group15_SEproject wiki!
 
