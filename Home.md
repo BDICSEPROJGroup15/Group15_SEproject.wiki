@@ -13,6 +13,7 @@ Hi, all the members of group 15. For convenience, I would like to share our find
 - 代码 Code
 ## Progres 
 在这里更新你本周的进度 Update your progress for this week here.
+[Jiadi Li 17205985 Maintain](https://github.com/BDICSEPROJGroup15/Group15_SEproject/wiki/Progress:--Jiadi-Li-(maintain-group)-17205985)
 
 
 
