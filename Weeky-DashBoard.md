@@ -4,6 +4,31 @@
 ## Deadline
 - Project proposal -- 3/27/Fri
 
+# Week 05
+
+## Tasks for this week:
+- Weekly update --- 这周王谢男 （0 0）
+- 写码
+
+## Pitch 分工
+- Introduction - 杨
+- Needs/Problem - 李
+- Goals/Objectives & Next steps- 吴
+- Scope of work - 姚
+- Budge & TimeTable & Key Personnel & Evaluation 王
+- Evaluation 
+- Endorsements
+- Summary 
+
+
+## Abstract Of Lessons
+**Task**:
+
+
+
+
+***
+
 # Week 04
 
 ## Abstract Of Lessons
